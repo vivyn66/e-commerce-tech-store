@@ -1,0 +1,23 @@
+# Maven
+**/target/
+*.class
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.settings/
+.project/
+.classpath/
+.factorypath
+
+# Environment variables & secrets
+.env
+.env.local
+backend.zip
+
+# OS files
+Thumbs.db
+desktop.ini

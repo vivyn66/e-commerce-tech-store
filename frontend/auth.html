@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sign In or Register to place orders at NextGen Tech Store.">
+    <title>Sign In / Register — NextGen Tech Store</title>
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header id="main-header">
+        <div class="logo" id="header-logo" onclick="window.location.href='index.html'" style="cursor:pointer;">
+            NextGen <span>Tech Store</span>
+        </div>
+        
+        <nav id="header-nav">
+            <a href="index.html" class="nav-link" id="nav-home">Home</a>
+            <a href="cart.html" class="nav-link" id="nav-cart-link">Cart & Checkout</a>
+        </nav>
+
+        <div class="header-actions" id="header-actions-group">
+            <div class="cart-icon" id="btn-cart-icon" onclick="window.location.href='cart.html'">
+                🛒
+                <span class="cart-badge" id="cart-badge-count" style="display: none;">0</span>
+            </div>
+            
+            <div id="header-auth-container">
+                <!-- Programmatically populated by auth.js -->
+            </div>
+        </div>
+    </header>
+
+    <!-- Auth Container Box -->
+    <main class="auth-container" id="auth-portal-card">
+        
+        <div class="auth-header" id="auth-portal-header">
+            <h2 style="font-size:1.8rem; font-weight:800;" id="auth-heading">Join NextGen Tech</h2>
+            <p style="color:var(--text-secondary); font-size:0.9rem;" id="auth-subtext">Sign in to manage cart checkouts and track orders.</p>
+        </div>
+
+        <!-- Auth Tabs -->
+        <div class="auth-tabs" id="auth-tabs-toggle">
+            <div class="auth-tab active" id="login-tab">Sign In</div>
+            <div class="auth-tab" id="register-tab">Register</div>
+        </div>
+
+        <!-- Login Form -->
+        <form class="auth-form active" id="login-form">
+            <div class="form-group">
+                <label for="login-username">Username</label>
+                <div class="input-wrapper">
+                    <input type="text" id="login-username" required placeholder="Enter username" autocomplete="username">
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="login-password">Password</label>
+                <div class="input-wrapper">
+                    <input type="password" id="login-password" required placeholder="Enter password" autocomplete="current-password">
+                </div>
+            </div>
+
+            <button type="submit" class="btn-primary" style="margin-top:1rem;" id="btn-login-submit">
+                Sign In
+            </button>
+        </form>
+
+        <!-- Register Form -->
+        <form class="auth-form" id="register-form">
+            <div class="form-group">
+                <label for="register-username">Username</label>
+                <div class="input-wrapper">
+                    <input type="text" id="register-username" required placeholder="Choose a username" autocomplete="username">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="register-email">Email Address</label>
+                <div class="input-wrapper">
+                    <input type="email" id="register-email" required placeholder="Enter email address" autocomplete="email">
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="register-password">Password</label>
+                <div class="input-wrapper">
+                    <input type="password" id="register-password" required placeholder="Choose a secure password" autocomplete="new-password">
+                </div>
+            </div>
+
+            <button type="submit" class="btn-primary" style="margin-top:1rem;" id="btn-register-submit">
+                Register
+            </button>
+        </form>
+
+    </main>
+
+    <!-- Toast Notifications Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Script Entrypoint -->
+    <script type="module" src="js/auth.js"></script>
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
