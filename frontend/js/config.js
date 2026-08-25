@@ -3,4 +3,4 @@ const isLocal = window.location.hostname === 'localhost' || window.location.host
 
 export const API_BASE_URL = isLocal 
     ? 'http://localhost:8080/api' 
-    : 'https://ecommerce-backend-render.onrender.com/api'; // Replace with deployed Render backend URL
+    : 'https://e-commerce-tech-store-backend.onrender.com/api';
