@@ -87,11 +87,10 @@
 			<version>2.6.0</version>
 		</dependency>
 
-		<!-- H2 Database for Testing -->
+		<!-- H2 Database for Testing & Fallback -->
 		<dependency>
 			<groupId>com.h2database</groupId>
 			<artifactId>h2</artifactId>
-			<scope>test</scope>
 		</dependency>
 
 		<!-- Testing dependencies -->
